@@ -12,3 +12,9 @@
 - 실제아이콘·sourcecivic_archive paper/navy palette·번들폰트, 명시적설명용SVG 도식. 실제앱스크린샷0/원source104전체SHA/mode반복일치.
 - Chrome 실제1280 EN·390 EN/KO·320 EN/KO 가로넘침0/번역누락0·SVG텍스트범위검사0/언어버튼실전환·콘솔오류0. 미출시/다운로드링크0·유료다운로드정기구독없음·독립비제휴/평가미제공 안내 확인.
 - 전용지원개인정보HTTP200·#support실재, 로컬QA/원본경로목록은공개Git제외. AppPrivacy Store게시상태나native실QA와별개, Storewrite0.
+
+## 2026-11-19T02:04:27.455594+00:00 — 실제 공개 배포 확인
+- 공개repo https://github.com/MCYJ/solo-grade4-transition-lab-web ; 공개사이트 https://mcyj.github.io/solo-grade4-transition-lab-web/ .
+- main/root GitHub Pages legacy built(initial4861fba5…)·실공개HTML/CSS/JS/아이콘200·로컬byte동일. 별도Actions워크플로0.
+- 공개Chrome ?lang=ko 실제한국어·390px가로넘침0/번역누락0/실아이콘로드/설명용그림표시·English버튼실전환·viewport복원. Comingsoon/구독없음/다운로드링크0 및 native화면0 유지.
+- 원104·runtime32·oldwidget37·NoData감사/native계획변경0, 앱native검증·AppPrivacy게시·Store출시와웹공개는별개. 로컬preview서버만CAS확인후정상종료,다른프로세스변경0.
