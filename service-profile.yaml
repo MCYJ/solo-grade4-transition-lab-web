@@ -1,0 +1,24 @@
+service:
+  id: "glb-2643"
+  slug: "solo-grade4-transition-lab-web"
+  appName: "Solo Grade 4 Transition Lab"
+  publisher: "RushLabs"
+  websiteLocales: ["en", "ko"]
+app:
+  androidPackage: "app.mcyj.examprep.glb2643"
+  iosBundleIdentifier: "app.mcyj.examprep.glb2643"
+  appStoreId: "6829988238"
+  interfaceLanguage: "en"
+  publicStatus: "coming-soon"
+  paidDownload: true
+  subscriptionEnabled: false
+web:
+  origin: "https://mcyj.github.io"
+  basePath: "/solo-grade4-transition-lab-web/"
+  supportUrl: "https://mcyj.github.io/rushlabs-app-privacy/glb-2643/#support"
+  privacyUrl: "https://mcyj.github.io/rushlabs-app-privacy/glb-2643/"
+operations:
+  deployment: "github-pages-main-root-legacy"
+  analytics: false
+  trackingCookies: false
+  appScreenshotClaims: false

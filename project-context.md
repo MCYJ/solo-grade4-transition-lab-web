@@ -1,0 +1,14 @@
+# Solo Grade 4 Transition Lab — 전용 소개 사이트
+
+## 고정 범위
+- 기존앱 GLB2643, App6829988238/bundle app.mcyj.examprep.glb2643, title Solo Grade 4 Transition Lab/subtitle Compare Dance Transitions.
+- 앱source104/e64119f82… 원본·격리·runtime32·widget37 및nativeQA원형보존. 앱source/SDK/VM/Store변경0.
+- native실화면검증0이므로 실제앱스크린샷·UI모형0. 실제아이콘 및 명시적 설명용 SVG 도식만 사용.
+- 전용repo검색 glb2643/solo grade4 transition 0·정확 solo-grade4-transition-lab-web GET404로중복없음확인.
+- EN/KO 웹, 앱UI영어명시. 3slot portfolio/버전별pair/recorded vs planned·unknown정확설명, 로컬개인메모/정기구독없음/Comingsoon/독립비제휴·실기평가미제공. 지원·정책은 기존전용2643페이지와#support.
+- 배포는 main/root GitHub Pages legacy. 새Actions워크플로0·비밀파일/로그공개0.
+
+## 구현·로컬 화면 검증
+- 실제아이콘·sourcecivic_archive paper/navy palette·번들폰트, 명시적설명용SVG 도식. 실제앱스크린샷0/원source104전체SHA/mode반복일치.
+- Chrome 실제1280 EN·390 EN/KO·320 EN/KO 가로넘침0/번역누락0·SVG텍스트범위검사0/언어버튼실전환·콘솔오류0. 미출시/다운로드링크0·유료다운로드정기구독없음·독립비제휴/평가미제공 안내 확인.
+- 전용지원개인정보HTTP200·#support실재, 로컬QA/원본경로목록은공개Git제외. AppPrivacy Store게시상태나native실QA와별개, Storewrite0.
