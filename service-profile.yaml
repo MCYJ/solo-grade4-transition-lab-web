@@ -9,7 +9,8 @@ app:
   iosBundleIdentifier: "app.mcyj.examprep.glb2643"
   appStoreId: "6829988238"
   interfaceLanguage: "en"
-  publicStatus: "coming-soon"
+  publicStatus: "available"
+  appStoreUrl: "https://apps.apple.com/gb/app/solo-grade-4-transition-lab/id6829988238"
   paidDownload: true
   subscriptionEnabled: false
 web:

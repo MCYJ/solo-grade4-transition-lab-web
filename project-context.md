@@ -18,3 +18,7 @@
 - main/root GitHub Pages legacy built(initial4861fba5…)·실공개HTML/CSS/JS/아이콘200·로컬byte동일. 별도Actions워크플로0.
 - 공개Chrome ?lang=ko 실제한국어·390px가로넘침0/번역누락0/실아이콘로드/설명용그림표시·English버튼실전환·viewport복원. Comingsoon/구독없음/다운로드링크0 및 native화면0 유지.
 - 원104·runtime32·oldwidget37·NoData감사/native계획변경0, 앱native검증·AppPrivacy게시·Store출시와웹공개는별개. 로컬preview서버만CAS확인후정상종료,다른프로세스변경0.
+
+## 2026-12-14 KST 공개 앱 링크 갱신
+
+- Apple 영국 조회에서 GLB2643 앱 ID 6829988238 및 배포 1.0.0을 확인해 기존 웹의 출시 예정 문구를 교체하고 영국 App Store 링크를 연결했다. 기존 영문·한글 지원 링크와 앱 기능 설명을 유지했다.

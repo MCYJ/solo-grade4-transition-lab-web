@@ -7,7 +7,7 @@ english.localTitle = 'Save the context.\nReturn to it later.';
 const korean = {
   skip:'본문으로 건너뛰기', eyebrow:'춤의 전환을 비교하는 학습 노트', hero1:'전환의 변화를,', hero2:'맥락과 함께.',
   intro:'전후 비교 뒤에 있는 맥락을 남겨 보세요. 세 춤의 이름과 출처, 서로 다른 포트폴리오 버전을 보관하고, 계획한 내용과 실제 관찰 기록을 구분할 수 있어요.',
-  explore:'노트의 구조 살펴보기 ↗', soon:'App Store · 출시 준비 중', release:'정기구독 없는 유료 다운로드 앱으로 준비하고 있습니다. 출시 후 다운로드 링크를 안내할게요.',
+  explore:'노트의 구조 살펴보기 ↗', store:'영국 App Store에서 보기 ↗', release:'정기구독 없이 유료로 다운로드할 수 있습니다.',
   heroFoot:'내가 입력한 기록과 맥락을 위한 도구입니다. 실기를 자동 평가하지 않아요.',
   illustrationLabel:'기능 설명용 그림 · 실제 앱 화면이 아닙니다',
   diagramTitle:'세 춤의 출처, 서로 다른 버전과 전후 관찰의 구조',

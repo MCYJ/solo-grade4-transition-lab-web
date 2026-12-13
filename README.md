@@ -6,7 +6,7 @@ Static HTML/CSS/JavaScript with English default and Korean website copy. Use the
 
 The conceptual SVG explains three named dance sources, portfolio versions and version-bound observation pairs. It is explicitly labeled **not an app screenshot**. No app UI screenshot or invented interface is included. The real app icon is preserved unchanged.
 
-The app is **coming soon**, planned as a paid download without a subscription. There are no app download links, accounts, tracking cookies, analytics, payment forms or remote APIs in this site. Support and privacy link to the existing dedicated app page.
+The app is available on the [UK App Store](https://apps.apple.com/gb/app/solo-grade-4-transition-lab/id6829988238) as a paid download without a subscription. The site has no accounts, tracking cookies, analytics, payment forms or remote APIs. Support and privacy link to the existing dedicated app page.
 
 Deploy the `main` branch root using static GitHub Pages (`legacy`). `.nojekyll` is included. No custom GitHub Actions build workflow is required.
 
